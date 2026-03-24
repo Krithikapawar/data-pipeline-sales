@@ -1,0 +1,16 @@
+Order ID,Order Date,Region,Product,Sales,Quantity
+1001,2023-01-05,East,Laptop,50000,2
+1002,2023-01-06,West,Mobile,20000,3
+1003,2023-01-07,North,Tablet,15000,1
+1004,2023-01-08,South,Laptop,52000,1
+1005,2023-01-09,East,Mobile,18000,2
+1006,2023-01-10,West,Tablet,14000,4
+1007,2023-01-11,North,Laptop,51000,1
+1008,2023-01-12,South,Mobile,22000,2
+1009,2023-01-13,East,Tablet,16000,3
+1010,2023-01-14,West,Laptop,53000,2
+1011,2023-01-15,North,Mobile,21000,1
+1012,2023-01-16,South,Tablet,15500,2
+1013,2023-01-17,East,Laptop,50500,1
+1014,2023-01-18,West,Mobile,19500,3
+1015,2023-01-19,North,Tablet,14500,2
